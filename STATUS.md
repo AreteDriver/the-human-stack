@@ -2,33 +2,34 @@
 
 | Attribute | Value |
 |-----------|-------|
-| Status | **OPERATIONAL** |
-| Last verified | 2026-07-16 |
+| Status | **ACTIVE INDEPENDENT REFERENCE** |
+| Last verified | 2026-08-31 |
 | Installable? | N/A — this is a reference, not software |
-| Tested? | Evidence-graded claims; 13 benchmarked (E3), 6 production case studies (E4) |
-| Documented? | Yes — living manual with editorial constitution |
+| Tested? | Claims are evidence-graded inside the repository; evidence levels are not external certification |
+| Documented? | Yes — living manual, templates, contribution rules, and status boundaries |
 
-## What Works
+## What works
 
-- **Evidence Framework:** Every claim graded E0–E5 with explicit criteria
-- **Living Manual:** 4 chapters (Operations, Architecture, Engineering Reviews, Research) with templates
-- **Constitution:** Editorial rules that govern revision, retirement, and promotion of claims
-- **Dashboard:** Public metrics showing hypothesis → validated knowledge pipeline
-- **Templates:** Standard formats for chapters, reviews, benchmarks, postmortems
+- A documented evidence framework with explicit maturity criteria.
+- A living manual connecting operations, evaluation, architecture, reviews, and failure analysis.
+- Editorial rules for revising, retiring, and promoting claims.
+- Reusable templates for decisions, reviews, benchmarks, and postmortems.
 
-## What Doesn't Work Yet
+## What does not work yet
 
-- Zero independent reproductions (E5) — the highest evidence grade remains unclaimed
-- No automated link checker or stale-reference detection in CI
-- Not yet integrated as Animus Knowledge Curator source
+- No independent reproduction has reached the highest evidence level.
+- No automated link checker or stale-reference detection is currently documented as active.
+- The methodology has not been validated as an industry standard.
+- Repository evidence should not be read as employer production ownership.
 
 ## Usage
 
 ```bash
 git clone https://github.com/AreteDriver/the-human-stack.git
-# Read VISION.md → CONSTITUTION.md → manual/START-HERE.md
 ```
 
-## Relationship to Animus
+Read `VISION.md`, `CONSTITUTION.md`, and `manual/START-HERE.md`, then follow the evidence links attached to individual claims.
 
-The Human Stack is the **methodology** that Animus implements. Animus is the engineering system; this repository is the reasoning behind it. Claims in the manual are tested by Animus features (e.g., eval practice, session continuity, evidence baselines).
+## Scope
+
+The Human Stack is an independent implementation and operations methodology. It demonstrates process thinking, evidence discipline, and technical communication; it is not a deployable product or a claim of enterprise consulting history.
