@@ -10,6 +10,22 @@
 
 The Human Stack is a living engineering reference for deploying, operating, and evaluating AI systems in production. It is not documentation for a single product. It is not a blog. It is a public research lab: a continuously revised body of engineering knowledge where claims become stronger as evidence accumulates.
 
+## 60-second review
+
+1. Open [Start Here](manual/START-HERE.md).
+2. Review the [evidence model](EVIDENCE.md) and [maturity model](MATURITY.md).
+3. Inspect a practical template or case study from the manual.
+
+## What this demonstrates
+
+- Translating Lean operations and standard work into evaluation, controls, documentation, and human handoffs for AI workflows.
+- Evidence grading, decision discipline, failure analysis, and clear technical communication.
+- A practical implementation method rather than a claim of employer production ownership.
+
+## Current status and limitations
+
+This is a living independent reference, not an industry standard or deployable software package. Its claims use the repository's evidence scale and should be read with their cited evidence and limitations. See [Project Status](STATUS.md), [Roadmap](ROADMAP.md), and [Contributing](CONTRIBUTING.md).
+
 ## Start Here
 
 1. **[VISION.md](VISION.md)** — What this project is and why it exists.
