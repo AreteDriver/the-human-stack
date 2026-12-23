@@ -79,7 +79,7 @@ See [ROADMAP.md](ROADMAP.md) for planned revisions.
 ## Related Projects
 
 - **[animus](https://github.com/AreteDriver/animus)** — Reference implementation: personal AI operating environment with evidence-graded maturity
-- **[ai-spend](https://github.com/AreteDriver/ai-spend)** — Cost observability as a concrete example of the methodology in practice
+- **[ai-spend](https://pypi.org/project/ai-spend/)** — Cost observability as a concrete example of the methodology in practice
 - **[ai-skills](https://github.com/AreteDriver/ai-skills)** — Operationalized engineering practices as Claude Code skills
 
 ---
